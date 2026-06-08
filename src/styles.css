@@ -659,19 +659,19 @@ h1 {
 }
 
 .project-one {
-  background-image: url("../public/assets/project-aigc-studio.jpg");
+  background-image: url("/assets/project-aigc-studio.jpg");
 }
 
 .project-two {
-  background-image: url("../public/assets/project-campus-food.jpg");
+  background-image: url("/assets/project-campus-food.jpg");
 }
 
 .project-three {
-  background-image: url("../public/assets/project-digital-exhibit.jpg");
+  background-image: url("/assets/project-digital-exhibit.jpg");
 }
 
 .project-four {
-  background-image: url("../public/assets/project-product-poster.jpg");
+  background-image: url("/assets/project-product-poster.jpg");
 }
 
 .project-card,
